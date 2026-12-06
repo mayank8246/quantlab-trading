@@ -1,0 +1,29 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated data (raw sample CSVs in data/raw ARE tracked; they are small and reproducible)
+data/processed/*
+!data/processed/.gitkeep
+data/*.db
+*.db
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets and local tooling
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+node_modules/
+.next/
+test-results/
+playwright-report/
+frontend/.git-nested-backup/

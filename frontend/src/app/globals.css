@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #080e1c;
+  --panel: #0e1628;
+  --panel-2: #131e36;
+  --line: #1b2a47;
+  --fg: #e6e9ef;
+  --muted: #8a95a8;
+  --gold: #22c07a;
+  --gold-dim: #178a58;
+  --up: #22c07a;
+  --down: #ef4f5e;
+  --info: #4c8dff;
+  --amber: #e5a935;
+  --violet: #a07bf5;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel2: var(--panel-2);
+  --color-line: var(--line);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-gold: var(--gold);
+  --color-golddim: var(--gold-dim);
+  --color-up: var(--up);
+  --color-down: var(--down);
+  --color-info: var(--info);
+  --color-amber: var(--amber);
+  --color-violet: var(--violet);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html { color-scheme: dark; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-sans); }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--line); border-radius: 6px; }
+.num { font-variant-numeric: tabular-nums; }
+@keyframes shimmer { 0% { opacity: .55 } 50% { opacity: .9 } 100% { opacity: .55 } }
+.skeleton { background: var(--panel-2); border-radius: 6px; animation: shimmer 1.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
